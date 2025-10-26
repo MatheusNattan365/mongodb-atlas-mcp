@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "MongoDBAtlas": {
+      "command": "bash",
+      "args": ["-c", "cd C:\\Users\\LINX\\PROJECTS\\MCPs\\mongodb-mcp && ./scripts/mcp.sh"],
+      "env": {
+        "MONGODB_URI": "mongodb+srv://your-connection-string",
+        "READ_ONLY": "true"
+      }
+    }
+  }
+}

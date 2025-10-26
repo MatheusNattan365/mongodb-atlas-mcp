@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "MongoDBAtlas": {
+      "command": "cmd",
+      "args": ["/c", "cd /d C:\\Users\\LINX\\PROJECTS\\MCPs\\mongodb-mcp && scripts\\mcp.cmd"],
+      "env": {
+        "MONGODB_URI": "mongodb+srv://your-username:your-password@your-cluster.mongodb.net/?retryWrites=true&w=majority",
+        "READ_ONLY": "true"
+      }
+    }
+  }
+}

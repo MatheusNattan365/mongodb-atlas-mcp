@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  mcp:
+    build: .
+    image: mongodb-atlas-mcp:latest
+    environment:
+      - NODE_ENV=production
+      - READ_ONLY=${READ_ONLY:-true}
+      - MONGODB_URI=${MONGODB_URI}
+      - MONGODB_DB_DEFAULT=${MONGODB_DB_DEFAULT:-admin}
+    env_file:
+      - ./.env
+    # No ports needed for stdio MCP. Use scripts/mcp.sh or mcp.cmd to pipe stdio.
+    stdin_open: true
+    tty: false
